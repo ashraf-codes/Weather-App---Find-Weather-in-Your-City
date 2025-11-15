@@ -1,0 +1,22 @@
+@media (max-width: 768px) {
+    .search-box {
+        flex-direction: column;
+    }
+
+    .temperature {
+        font-size: 3rem;
+    }
+
+    .weather-details {
+        gap: 1rem;
+    }
+
+    .newsletter {
+        flex-direction: column;
+    }
+
+    .social-icons {
+        justify-content: center;
+        margin-top: 1rem;
+    }
+}
